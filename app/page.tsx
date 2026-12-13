@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 	metadataBase: new URL("https://indrajitsahani.com"),
 	title: "Indrajit Sahani - Full-Stack Developer at Sendkit (Enrich Labs)",
 	description:
-		"Indrajit Sahani is a full-stack developer who handles Sendkit's engineering end to end at Enrich Labs: product engineering, infrastructure, observability, email deliverability, and AI tooling.",
+		"Indrajit Sahani is a full-stack developer who steers the engineering of Sendkit end to end at Enrich Labs: product engineering, infrastructure, observability, email deliverability, and AI tooling.",
 	keywords: [
 		"Indrajit Sahani",
 		"Full Stack Developer",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 		images: [defaultOgImage],
 		title: "Indrajit Sahani - Full-Stack Developer at Sendkit (Enrich Labs)",
 		description:
-			"Full-stack developer who builds and runs production systems. Handles Sendkit's engineering end to end at Enrich Labs.",
+			"Full-stack developer who builds and runs production systems. Steers the engineering of Sendkit end to end at Enrich Labs.",
 		url: "https://indrajitsahani.com",
 		siteName: "Indrajit Sahani's Portfolio",
 		type: "website",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 		card: "summary_large_image",
 		title: "Indrajit Sahani - Full-Stack Developer at Sendkit (Enrich Labs)",
 		description:
-			"Full-stack developer who builds and runs production systems. Handles Sendkit's engineering end to end at Enrich Labs.",
+			"Full-stack developer who builds and runs production systems. Steers the engineering of Sendkit end to end at Enrich Labs.",
 		creator: "@sahani_indrajit",
 		site: "@sahani_indrajit",
 	},
@@ -167,7 +167,7 @@ export default function Page() {
 							Enrich Labs
 						</Badge>
 					</span>
-					, where I handle the engineering for <strong>Sendkit</strong>, a cold
+					, where I steer the engineering of <strong>Sendkit</strong>, a cold
 					email platform for agencies and GTM teams, end to end. That covers
 					product, backend, and infrastructure, and working with the team on how
 					everything should be built and shipped. Lately that's been production
