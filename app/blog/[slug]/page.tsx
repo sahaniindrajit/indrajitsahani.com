@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Separator from "../../components/separator";
 import { getBlogPost, getBlogPosts } from "../../lib/posts";
-import formatDate from "../../utils/formatDate";
+import PublishedDate from "../../components/published-date";
 
 const SITE_URL = "https://indrajitsahani.com";
 
@@ -127,7 +127,7 @@ export default async function BlogPostPage({
 			<h1 className="mt-4 font-medium text-2xl tracking-tight">{post.title}</h1>
 
 			<div className="mt-2 flex items-center gap-2 text-sm text-neutral-500 dark:text-neutral-400">
-				<time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
+				<PublishedDate date={post.publishedAt} />
 				{post.readTimeInMinutes ? (
 					<>
 						<span aria-hidden>·</span>

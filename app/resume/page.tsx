@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 	metadataBase: new URL("https://indrajitsahani.com"),
 	title: "Resume",
 	description:
-		"Indrajit Sahani's resume: Full-Stack Developer owning Sendkit end to end at Enrich Labs. Experienced in TypeScript, Node.js, Go, MongoDB, Redis, Docker & OpenTelemetry.",
+		"Indrajit Sahani's resume: Full-Stack Developer working on Sendkit end to end at Enrich Labs. Experienced in TypeScript, Node.js, Go, MongoDB, Redis, Docker & OpenTelemetry.",
 	keywords: [
 		"Indrajit Sahani Resume",
 		"Full Stack Developer Resume",
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
 		title: "Resume - Full-Stack Developer Experience | Indrajit Sahani",
 		siteName: "Indrajit Sahani's Portfolio",
 		description:
-			"Full-Stack Developer owning Sendkit end to end at Enrich Labs. Experienced in TypeScript, Node.js, Go, MongoDB, Redis, Docker & OpenTelemetry.",
+			"Full-Stack Developer working on Sendkit end to end at Enrich Labs. Experienced in TypeScript, Node.js, Go, MongoDB, Redis, Docker & OpenTelemetry.",
 	},
 	twitter: {
 		images: [defaultOgImage.url],
 		card: "summary_large_image",
 		title: "Resume - Full-Stack Developer Experience | Indrajit Sahani",
 		description:
-			"Full-Stack Developer owning Sendkit end to end at Enrich Labs. Experienced in TypeScript, Node.js, Go, MongoDB, Redis, Docker & OpenTelemetry.",
+			"Full-Stack Developer working on Sendkit end to end at Enrich Labs. Experienced in TypeScript, Node.js, Go, MongoDB, Redis, Docker & OpenTelemetry.",
 		creator: "@sahani_indrajit",
 		site: "@sahani_indrajit",
 	},
@@ -90,7 +90,7 @@ const resumeData = {
 						"OpenTelemetry",
 					],
 					responsibilities: [
-						"Own Sendkit, a cold email platform for agencies and GTM teams, end to end: engineering across product, backend, and infrastructure, plus coordinating with the team on how features and systems should work.",
+						"Work on Sendkit, a cold email platform for agencies and GTM teams, end to end: engineering across product, backend, and infrastructure, plus coordinating with the team on how features and systems should work.",
 						"Built monitoring and observability across all production servers and services.",
 						"Shipped the Sendkit CLI and MCP integrations, letting users and AI agents manage campaigns, mailboxes, and leads directly.",
 						"Drive email deliverability work: diagnosing bounces, mail provider blocks, and sender reputation issues.",
@@ -197,7 +197,7 @@ export default function WorkPage() {
 				</h1>
 			</div>
 			<p className="sr-only">
-				Professional resume of Indrajit Sahani, a product-minded Full-Stack Developer. Owns Sendkit, a cold email platform, end to end at Enrich Labs, across product engineering, infrastructure, observability, email deliverability, and AI integrations. Previously built Linkbird, a LinkedIn automation platform, from the ground up. Experienced in React, Next.js, TypeScript, Node.js, Go, MongoDB, PostgreSQL, Redis, Docker, and OpenTelemetry. Pursuing a B.Tech in Information Technology from Guru Gobind Singh Indraprastha University, Delhi.
+				Professional resume of Indrajit Sahani, a product-minded Full-Stack Developer. Works on Sendkit, a cold email platform, end to end at Enrich Labs, across product engineering, infrastructure, observability, email deliverability, and AI integrations. Previously built Linkbird, a LinkedIn automation platform, from the ground up. Experienced in React, Next.js, TypeScript, Node.js, Go, MongoDB, PostgreSQL, Redis, Docker, and OpenTelemetry. Pursuing a B.Tech in Information Technology from Guru Gobind Singh Indraprastha University, Delhi.
 			</p>
 
 			{/* Traditional PDF résumé */}

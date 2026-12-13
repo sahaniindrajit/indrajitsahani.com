@@ -1,33 +1,35 @@
-function formatDate(date: string) {
-	let currentDate = new Date();
-	if (!date.includes("T")) {
-		date = `${date}T00:00:00`;
-	}
-	let targetDate = new Date(date);
+function parseDate(date: string) {
+	return new Date(date.includes("T") ? date : `${date}T00:00:00`);
+}
 
-	let yearsAgo = currentDate.getFullYear() - targetDate.getFullYear();
-	let monthsAgo = currentDate.getMonth() - targetDate.getMonth();
-	let daysAgo = currentDate.getDate() - targetDate.getDate();
-
-	let formattedDate = "";
-
-	if (yearsAgo > 0) {
-		formattedDate = `${yearsAgo}y ago`;
-	} else if (monthsAgo > 0) {
-		formattedDate = `${monthsAgo}mo ago`;
-	} else if (daysAgo > 0) {
-		formattedDate = `${daysAgo}d ago`;
-	} else {
-		formattedDate = "Today";
-	}
-
-	let fullDate = targetDate.toLocaleString("en-us", {
+export function formatFullDate(date: string) {
+	return parseDate(date).toLocaleString("en-us", {
 		month: "long",
 		day: "numeric",
 		year: "numeric",
 	});
+}
 
-	return `${fullDate} (${formattedDate})`;
+export function formatRelativeDate(date: string, now: Date = new Date()) {
+	const target = parseDate(date);
+	const startOfDay = (d: Date) =>
+		new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+	const days = Math.round((startOfDay(now) - startOfDay(target)) / 86_400_000);
+
+	if (days <= 0) return "Today";
+	if (days === 1) return "Yesterday";
+	if (days < 30) return `${days}d ago`;
+
+	let months =
+		(now.getFullYear() - target.getFullYear()) * 12 +
+		(now.getMonth() - target.getMonth());
+	if (now.getDate() < target.getDate()) months -= 1;
+	if (months < 12) return `${Math.max(months, 1)}mo ago`;
+	return `${Math.floor(months / 12)}y ago`;
+}
+
+function formatDate(date: string) {
+	return `${formatFullDate(date)} (${formatRelativeDate(date)})`;
 }
 
 export default formatDate;

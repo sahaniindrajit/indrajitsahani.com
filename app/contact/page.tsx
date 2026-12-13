@@ -60,7 +60,7 @@ export default function ContactPage() {
 				Let's build something 📧
 			</h1>
 			<p className="sr-only">
-				Contact Indrajit Sahani, a full-stack developer who owns Sendkit end to
+				Contact Indrajit Sahani, a full-stack developer who works on Sendkit end to
 				end at Enrich Labs. Reach out via email, a direct message on X, or
 				LinkedIn.
 			</p>

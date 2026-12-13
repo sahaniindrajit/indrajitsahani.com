@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Separator from "../components/separator";
 import { getBlogPosts } from "../lib/posts";
-import formatDate from "../utils/formatDate";
+import PublishedDate from "../components/published-date";
 import { defaultOgImage } from "../utils/seo";
 
 const SITE_URL = "https://indrajitsahani.com";
@@ -117,9 +117,7 @@ export default async function BlogPage() {
 									{post.title}
 								</h2>
 								<div className="mt-1 flex items-center gap-2 text-sm text-neutral-500 dark:text-neutral-400">
-									<time dateTime={post.publishedAt}>
-										{formatDate(post.publishedAt)}
-									</time>
+									<PublishedDate date={post.publishedAt} />
 									{post.readTimeInMinutes ? (
 										<>
 											<span aria-hidden>·</span>
