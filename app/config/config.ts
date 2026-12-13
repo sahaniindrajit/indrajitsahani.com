@@ -28,7 +28,7 @@ export const config = {
 		// Public Google Drive link, used for "View PDF" and as a print fallback
 		// until the local copy exists.
 		drive:
-			"https://drive.google.com/file/d/1-guiwqpad-7ZBwQLw5DvBr_gZXdYpG4O/view?usp=sharing",
+			"https://drive.google.com/file/d/15kjLNYqir7H9nNQ8v-iERMpTWgrScs9W/view?usp=sharing",
 	},
 	socials: {
 		email: "indrajit38mig@gmail.com",
